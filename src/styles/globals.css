@@ -1,0 +1,532 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 14px;
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  
+  /* Luxury Deep Navy, Cream & Royal Gold Color System - LIGHT MODE */
+  --background: #fdfcf8;                /* Light cream white background */
+  --foreground: #1a237e;                /* Deep navy for main text */
+  --card: #ffffff;                      /* Pure white cards background */
+  --card-foreground: #1a237e;           /* Deep navy text on cards */
+  --popover: #ffffff;
+  --popover-foreground: #1a237e;
+  
+  /* Primary - Deep Navy Blue */
+  --primary: #1a237e;                   /* Deep navy blue primary */
+  --primary-foreground: #ffffff;
+  --primary-hover: #283593;
+  
+  /* Aiyra Brand Blue - from logo */
+  --aiyra-blue: #4F7CF7;                /* Vibrant blue from Aiyra logo */
+  --aiyra-blue-hover: #3B69F4;          /* Darker shade for hover */
+  --aiyra-blue-light: #6B8EF9;          /* Lighter shade */
+  
+  /* Secondary - Light Cream */
+  --secondary: #faf8f2;                 /* Light cream secondary */
+  --secondary-foreground: #5a5a5a;      /* Medium gray text */
+  --secondary-hover: #f5f2e8;
+  
+  /* Accent - Royal Gold */
+  --accent: #d4af37;                    /* Royal gold accent */
+  --accent-foreground: #1a237e;
+  --accent-hover: #b8941f;
+  --accent-light: #f9f6e8;
+  
+  /* Status Colors - Royal Gold Theme */
+  --success: #d4af37;                   /* Royal gold for success */
+  --success-foreground: #1a237e;
+  --success-light: #f9f6e8;
+  
+  --warning: #e6c654;                   /* Light gold for warnings */
+  --warning-foreground: #1a237e;
+  --warning-light: #fefbf0;
+  
+  --error: #8b1538;                     /* Deep burgundy for errors */
+  --error-foreground: #ffffff;
+  --error-light: #fdf2f4;
+  
+  --info: #d4af37;                      /* Royal gold for info */
+  --info-foreground: #1a237e;
+  --info-light: #f9f6e8;
+  
+  /* Neutral System */
+  --muted: #f5f2e8;                     /* Light cream for muted elements */
+  --muted-foreground: #6b6b6b;          /* Medium gray for secondary text */
+  --border: rgba(26, 35, 126, 0.15);    /* Navy transparency for borders */
+  --input: #ffffff;
+  --input-background: #fdfcf8;          /* Light cream for inputs */
+  --input-border: rgba(26, 35, 126, 0.2);
+  --input-border-focus: #d4af37;        /* Royal gold for focus */
+  
+  /* Surface levels for depth */
+  --surface-primary: #ffffff;
+  --surface-secondary: #fdfcf8;
+  --surface-tertiary: #f5f2e8;
+  
+  /* Royal Gold Variations */
+  --gold-primary: #d4af37;              /* Main royal gold */
+  --gold-light: #e6c654;                /* Light gold */
+  --gold-dark: #b8941f;                 /* Dark gold */
+  --gold-shine: #f4e4a6;                /* Shiny gold highlight */
+  
+  /* Modern SaaS Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -1px rgb(0 0 0 / 0.06);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 10px 10px -5px rgb(0 0 0 / 0.04);
+  
+  /* Typography weights for Inter/Poppins */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;             /* Primary weight for UI */
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Text sizes optimized for SaaS */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  
+  /* Spacing system */
+  --spacing-xs: 0.25rem;   /* 4px */
+  --spacing-sm: 0.5rem;    /* 8px */
+  --spacing-md: 1rem;      /* 16px */
+  --spacing-lg: 1.5rem;    /* 24px */
+  --spacing-xl: 2rem;      /* 32px */
+  --spacing-2xl: 3rem;     /* 48px */
+  
+  /* Modern border radius */
+  --radius-sm: 0.375rem;   /* 6px */
+  --radius-md: 0.5rem;     /* 8px */
+  --radius-lg: 0.75rem;    /* 12px */
+  --radius-xl: 1rem;       /* 16px */
+  
+  /* Focus ring */
+  --ring: #030213;                      /* Dark primary for focus ring */
+  --ring-offset: #ffffff;
+}
+
+/* DARK MODE - Premium Luxury Dark Theme */
+.dark {
+  /* Dark backgrounds with sophisticated navy/charcoal tones */
+  --background: #0f1419;                /* Rich dark charcoal */
+  --foreground: #e8e6e3;                /* Soft cream white for text */
+  --card: #1a1f29;                      /* Elevated dark navy card */
+  --card-foreground: #e8e6e3;           /* Soft cream for card text */
+  --popover: #1a1f29;
+  --popover-foreground: #e8e6e3;
+  
+  /* Primary - Lighter navy for dark mode */
+  --primary: #4e5ba6;                   /* Lighter navy blue */
+  --primary-foreground: #ffffff;
+  --primary-hover: #5d6db6;
+  
+  /* Aiyra Brand Blue - Adjusted for dark mode */
+  --aiyra-blue: #5c8cff;                /* Brighter blue for visibility */
+  --aiyra-blue-hover: #7ba3ff;          /* Lighter hover */
+  --aiyra-blue-light: #8eb2ff;          /* Light accent */
+  
+  /* Secondary - Dark cream */
+  --secondary: #252a35;                 /* Dark secondary surface */
+  --secondary-foreground: #b8b6b3;      /* Muted cream text */
+  --secondary-hover: #2d3340;
+  
+  /* Accent - Royal Gold (stays vibrant in dark) */
+  --accent: #e6c654;                    /* Brighter gold for contrast */
+  --accent-foreground: #0f1419;         /* Dark text on gold */
+  --accent-hover: #f4d670;
+  --accent-light: #2a2416;              /* Dark gold background */
+  
+  /* Status Colors - Dark mode adjusted */
+  --success: #e6c654;                   /* Gold for success */
+  --success-foreground: #0f1419;
+  --success-light: #2a2416;
+  
+  --warning: #f4d670;                   /* Lighter gold warning */
+  --warning-foreground: #0f1419;
+  --warning-light: #2d2618;
+  
+  --error: #ff6b88;                     /* Brighter red for visibility */
+  --error-foreground: #ffffff;
+  --error-light: #2d1418;
+  
+  --info: #e6c654;                      /* Gold for info */
+  --info-foreground: #0f1419;
+  --info-light: #2a2416;
+  
+  /* Neutral System - Dark variants */
+  --muted: #252a35;                     /* Dark muted surface */
+  --muted-foreground: #9ca3af;          /* Light gray text */
+  --border: rgba(232, 230, 227, 0.15);  /* Light border with transparency */
+  --input: #1a1f29;
+  --input-background: #1a1f29;          /* Dark input background */
+  --input-border: rgba(232, 230, 227, 0.2);
+  --input-border-focus: #e6c654;        /* Gold focus */
+  
+  /* Surface levels for depth - Dark theme */
+  --surface-primary: #1a1f29;           /* Base surface */
+  --surface-secondary: #252a35;         /* Elevated surface */
+  --surface-tertiary: #2d3340;          /* Highest surface */
+  
+  /* Royal Gold Variations - Brighter for dark */
+  --gold-primary: #e6c654;              /* Brighter gold */
+  --gold-light: #f4d670;                /* Light gold */
+  --gold-dark: #d4af37;                 /* Standard gold */
+  --gold-shine: #ffeaa7;                /* Bright shine */
+  
+  /* Dark mode shadows - More pronounced */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -1px rgb(0 0 0 / 0.3);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -2px rgb(0 0 0 / 0.4);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.6), 0 10px 10px -5px rgb(0 0 0 / 0.5);
+  
+  /* Focus ring - Light for dark mode */
+  --ring: #e8e6e3;
+  --ring-offset: #0f1419;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-ring: var(--ring);
+  
+  /* Custom surface colors */
+  --color-surface-primary: var(--surface-primary);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-surface-tertiary: var(--surface-tertiary);
+  
+  /* Status colors */
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-light: var(--success-light);
+  
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning-light: var(--warning-light);
+  
+  --color-error: var(--error);
+  --color-error-foreground: var(--error-foreground);
+  --color-error-light: var(--error-light);
+  
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-info-light: var(--info-light);
+  
+  /* Shadow system */
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-xl: var(--shadow-xl);
+  
+  /* Radius system */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-normal);
+  }
+}
+
+/* Premium Typography System */
+@layer base {
+  h1 {
+    font-size: var(--text-3xl);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    color: var(--foreground);
+  }
+
+  h2 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    color: var(--foreground);
+  }
+
+  h3 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
+    color: var(--foreground);
+  }
+
+  h4 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.4;
+    color: var(--foreground);
+  }
+
+  h5, h6 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+    color: var(--foreground);
+  }
+
+  p {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.6;
+    color: var(--foreground);
+  }
+
+  label {
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+    color: var(--foreground);
+  }
+
+  button {
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.4;
+  }
+
+  input, textarea, select {
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+
+  small {
+    font-size: var(--text-xs);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.4;
+    color: var(--muted-foreground);
+  }
+}
+
+/* Modern SaaS Utility Classes */
+@layer utilities {
+  .shadow-soft {
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-md);
+  }
+  
+  .shadow-elevated {
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .shadow-floating {
+    box-shadow: var(--shadow-xl);
+  }
+  
+  .surface-primary {
+    background-color: var(--surface-primary);
+  }
+  
+  .surface-secondary {
+    background-color: var(--surface-secondary);
+  }
+  
+  .surface-tertiary {
+    background-color: var(--surface-tertiary);
+  }
+  
+  .text-muted {
+    color: var(--muted-foreground);
+  }
+  
+  .text-primary {
+    color: var(--primary);
+  }
+  
+  .text-secondary {
+    color: var(--secondary-foreground);
+  }
+  
+  .border-soft {
+    border-color: var(--border);
+  }
+  
+  .bg-primary-gradient {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
+  }
+  
+  .bg-accent-gradient {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hover) 100%);
+  }
+  
+  /* Additional utility classes for new color scheme */
+  .text-destructive {
+    color: var(--error);
+  }
+  
+  .bg-destructive {
+    background-color: var(--error);
+    color: var(--error-foreground);
+  }
+  
+  .border-muted {
+    border-color: var(--muted);
+  }
+  
+  .bg-input {
+    background-color: var(--input-background);
+  }
+  
+  .text-accent-foreground {
+    color: var(--accent-foreground);
+  }
+  
+  /* Modern button styles */
+  .btn-primary {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    border-radius: var(--radius-lg);
+    font-weight: var(--font-weight-medium);
+    transition: all 150ms ease;
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--primary-hover);
+    box-shadow: var(--shadow-md);
+  }
+  
+  .btn-accent {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+    border-radius: var(--radius-lg);
+    font-weight: var(--font-weight-medium);
+    transition: all 150ms ease;
+  }
+  
+  .btn-accent:hover {
+    background-color: var(--accent-hover);
+    box-shadow: var(--shadow-md);
+  }
+  
+  /* Card styling */
+  .card-modern {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-card);
+    transition: all 150ms ease;
+  }
+  
+  .card-modern:hover {
+    box-shadow: var(--shadow-elevated);
+  }
+}
+
+/* Focus and interaction states */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth transitions for modern feel */
+@layer base {
+  * {
+    transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+    transition-duration: 150ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+/* Custom scrollbar for premium feel */
+@layer base {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: var(--muted);
+    border-radius: var(--radius-md);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: var(--radius-md);
+    transition: background-color 150ms ease;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted-foreground);
+  }
+}
+
+/* Input and form styling */
+@layer components {
+  .input-modern {
+    background-color: var(--input-background);
+    border: 1px solid var(--input-border);
+    border-radius: var(--radius-lg);
+    padding: 0.75rem 1rem;
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-normal);
+    transition: all 150ms ease;
+  }
+  
+  .input-modern:focus {
+    border-color: var(--input-border-focus);
+    box-shadow: 0 0 0 3px rgb(59 130 246 / 0.1);
+  }
+  
+  .select-modern {
+    background-color: var(--input-background);
+    border: 1px solid var(--input-border);
+    border-radius: var(--radius-lg);
+    padding: 0.75rem 1rem;
+    font-size: var(--text-sm);
+  }
+}
